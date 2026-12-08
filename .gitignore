@@ -1,0 +1,10 @@
+# 提示词、素材与产物不入库
+workspace/
+output/
+*.mp4
+*.png
+*.jpg
+*.jpeg
+__pycache__/
+.env
+config.toml

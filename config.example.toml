@@ -1,0 +1,17 @@
+# 复制为 config.toml 后填写（config.toml 已被 .gitignore 忽略，不会入库）
+
+[ark]
+api_key = ""                                         # 火山方舟 API Key，必填
+model = "doubao-seedance-1-0-lite-i2v-250428"
+base_url = "https://ark.cn-beijing.volces.com/api/v3"
+poll_interval = 10                                   # 轮询间隔（秒）
+timeout = 1800                                       # 单段最长等待（秒）
+
+[video]
+ratio = "9:16"
+resolution = "1080p"
+duration = 10                                        # 分镜未指定时的默认单段时长
+width = 1080                                         # 拼接统一宽
+height = 1920                                        # 拼接统一高
+fps = 30
+output_dir = "output"
